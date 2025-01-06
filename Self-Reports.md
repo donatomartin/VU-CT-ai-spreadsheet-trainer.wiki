@@ -39,7 +39,7 @@ My work spanned across multiple areas of the project, from leading the team to d
 
 ---
 
-### 😺 Issues Closed
+## 😺 Issues Closed
 
 - [Working Groups #1](https://github.com/dononitram/CloudTechnologiesProject/issues/1)
 - [Predicted output is not displayed properly #2](https://github.com/dononitram/CloudTechnologiesProject/issues/2)
