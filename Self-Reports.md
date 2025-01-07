@@ -45,10 +45,4 @@ My work spanned across multiple areas of the project, from leading the team to d
 - [Predicted output is not displayed properly #2](https://github.com/dononitram/CloudTechnologiesProject/issues/2)
 - [Commas and Dots #4](https://github.com/dononitram/CloudTechnologiesProject/issues/4)
 
-# Nadir
-
-# Baizhan
-
 # Mohamed
-
-# Eldar
