@@ -45,4 +45,19 @@ My work spanned across multiple areas of the project, from leading the team to d
 - [Predicted output is not displayed properly #2](https://github.com/dononitram/CloudTechnologiesProject/issues/2)
 - [Commas and Dots #4](https://github.com/dononitram/CloudTechnologiesProject/issues/4)
 
+---
 # Mohamed
+
+## 💼 **Role and Contributions**
+
+Throughout the project, I contributed to both **documentation** and **cloud hosting**, collaborating effectively within the team to ensure success. Below is a detailed breakdown of my contributions:
+
+---
+
+### ☁️ **Cloud Hosting**
+- Created an **Ubuntu instance** on Oracle Cloud and deployed the application.
+
+---
+
+### 📚 **Documentation**
+- Authored significant portions of the project’s **documentation**, ensuring clarity and usability for both technical and non-technical stakeholders.
